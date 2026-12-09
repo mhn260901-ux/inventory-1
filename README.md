@@ -25,6 +25,6 @@ Proyek praktikum mata kuliah **Praktek Pemrograman WEB II** — Politeknik Bisni
 
 ## Identitas
 
-- Nama: Welly ramadhani
-- NIM: 25110084
+- Nama: muhammad hanafi nasution
+- NIM: 25110057
 - Kelas: TK Grup D
